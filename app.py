@@ -9,7 +9,7 @@ from jinja2 import DictLoader
 
 app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY", "dev_secret_change_me")
-DB = "mvp.db"
+DB = "/data/mvp.db"
 
 # ---------- База данных ----------
 def get_db():
